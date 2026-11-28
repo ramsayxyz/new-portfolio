@@ -1,15 +1,66 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- no one will ever read this super secret code message -->
-    <link rel="icon" type="image/svg+xml" href="/hmldevlogov2.svg">
-    <title>first website live git push test 2</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#39364d">
+  <meta name="description" content="HML Dev - ideas become real when you build them.">
+  <title>HML Dev | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <h1>Hello World</h1>
-    <p>first ever hand coded website!</p>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="HML home"><span>hml</span><i class="brand-mark"><b></b><b></b><b></b></i></a>
+    <nav aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="work.html">Work</a>
+      <a href="#upcoming">Upcoming Work</a>
+      <a href="#contact">Contact / Git</a>
+    </nav>
+  </header>
+
+  <main class="home-layout">
+    <section class="intro">
+      <p class="eyebrow"><span></span> BUILD LOG / 001</p>
+      <h1>Ideas become<br>real when you<br>build them.</h1>
+      <a class="cta" href="work.html">See what I've done <span>↗</span></a>
+      <p class="micro-legend"><i></i><i></i><i></i><span>design · code · manufacture</span></p>
+    </section>
+
+    <section class="panel process-panel" aria-labelledby="process-title">
+      <div class="panel-heading">
+        <div>
+          <h2 id="process-title">Make your next thing.</h2>
+          <p>A small system I use for ambitious work</p>
+        </div>
+        <span class="status"><i></i> Current Project: null</span>
+      </div>
+      <div class="process-grid">
+        <article class="step step-blue">
+          <div class="step-top"><span>01 / FRAME</span><i></i></div>
+          <h3>Find the useful<br>problem</h3>
+          <p>Find an issue or create one (I know that sounds bad)</p>
+        </article>
+        <article class="step step-green">
+          <div class="step-top"><span>02 / MAKE</span><i></i></div>
+          <h3>Prototype the core</h3>
+          <p>Build the smallest believable path and test it.</p>
+        </article>
+        <article class="step step-red wide">
+          <div class="step-top"><span>03 / SHIP</span><i></i></div>
+          <h3>Release, learn, repeat</h3>
+          <p>Put it in someone’s hands. Keep what works, document what changed, and make the next version sharper.</p>
+        </article>
+      </div>
+      <div class="panel-footer">
+        <span>CURRENT CODE STACK</span>
+        <strong>React&nbsp; / &nbsp;TypeScript&nbsp; / &nbsp;APIs&nbsp; / &nbsp;Figma</strong>
+      </div>
+    </section>
+  </main>
+  <footer id="contact" class="sr-only">Contact / Git</footer>
 </body>
-</html>   
+</html>
