@@ -221,3 +221,24 @@ nav a:hover::after, nav a.active::after { transform: scaleX(1); }
   .panel-footer { align-items: flex-start; flex-direction: column; }
   .panel-footer strong { text-align: left; }
 }
+/* footer fontage */
+.site-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 5%;
+  margin-top: 80px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1rem;
+  color: #a5a3b5;
+}
+
+/* footer text scaling */
+@media (max-width: 600px) {
+  .site-footer {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+}
